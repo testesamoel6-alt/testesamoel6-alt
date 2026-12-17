@@ -1,16 +1,19 @@
-## Hi there 👋
+#Samoel Henrique da Rosa
 
-<!--
-**testesamoel6-alt/testesamoel6-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Técnico em Informática em Joinville - SC.
 
-Here are some ideas to get you started:
+Gosto de tecnologia, programação e de entender como as coisas funcionam por trás da tela.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente estou aprendendo e praticando principalmente com:
+
+- JavaScript
+- linguagem C
+- HTML e CSS
+- SQL e MySQL
+- Node.js
+
+Aqui compartilho alguns projetos que desenvolvo durante meus estudos e experiências com programação.
+
+**Meu projeto:** [Samuel Sports](https://github.com/testesamoel6-alt/SamuelSports)
+
+**LinkedIn:** [Meu perfil](https://www.linkedin.com/in/samoel-henrique-da-rosa-9bb0263ab/)
